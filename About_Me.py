@@ -1,0 +1,6 @@
+print("Hello!")
+print("\nMy Name is Parikshith")
+print("\nI am 10 years old")
+print("\nMy Hobbys are Gaming, Art and Playing Soccar")
+print("\n34 x 56 is",34 * 56)
+print(" ")
